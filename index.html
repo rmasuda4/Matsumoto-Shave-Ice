@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matsumoto Shave Ice</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+        <div class="container-fluid px-5">
+            <!-- Left Navigation Links -->
+            <div class="collapse navbar-collapse" id="navbarLeft">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link fw-semibold" href="#">HOME</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-semibold" href="#">ABOUT</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-semibold" href="#">GALLERY</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-semibold" href="#">LOCATION</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-semibold" href="#" role="button" data-bs-toggle="dropdown">
+                            MENU
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Shave Ice</a></li>
+                            <li><a class="dropdown-item" href="#">Flavors</a></li>
+                            <li><a class="dropdown-item" href="#">Specials</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-semibold" href="#">SHOP</a>
+                    </li>
+                </ul>
+            </div>
+            
+            <!-- Center Logo -->
+            <a class="navbar-brand position-absolute top-0 start-50 translate-middle-x" href="#">
+                <img src="https://images.squarespace-cdn.com/content/v1/55e2518ee4b077beb02498cf/34e3d04a-f85b-41f5-8e60-b871459081ca/originallogo.jpg?format=500w" alt="Matsumoto Shave Ice Logo" class="logo-img">
+            </a>
+            
+            <!-- Right Navigation Links -->
+            <div class="collapse navbar-collapse" id="navbarRight">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link fw-semibold" href="#">CAREERS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-semibold" href="#">CONTACT</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link position-relative" href="#">
+                            <i class="bi bi-cart3 fs-4"></i>
+                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-dark">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Mobile Toggle Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section position-relative vh-100 overflow-hidden">
+        <img src="https://images.squarespace-cdn.com/content/v1/55e2518ee4b077beb02498cf/1738191696334-KFMNJA0PYLZGD46GE8OJ/P1030731.JPG?format=2500w" alt="Matsumoto Shave Ice" class="w-100 h-100 object-fit-cover">
+        <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center">
+            <div class="text-center text-white">
+                <h1 class="display-1 fw-bold mb-4 hero-title">Matsumoto<br>Shave Ice</h1>
+                <a href="#" class="btn btn-outline-light btn-lg rounded-pill px-5 py-3 fw-bold fs-4">Shop Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tagline Section -->
+    <section class="tagline-section position-relative overflow-hidden" style="height: 60vh;">
+        <img src="https://images.squarespace-cdn.com/content/v1/55e2518ee4b077beb02498cf/1738192361865-9EI0LONM2V1Y6NXTU5AO/DSC_1117+%282%29.JPG?format=2500w" alt="Rainbow Shave Ice" class="w-100 h-100 object-fit-cover">
+        <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center">
+            <div class="text-center text-white">
+                <h2 class="display-3 fw-bold tagline-text">"Serving the North Shore<br>since 1951"</h2>
+            </div>
+        </div>
+    </section>
+
+    <!-- Business Hours Section -->
+    <section class="business-hours-section position-relative vh-100 overflow-hidden">
+        <img src="https://images.squarespace-cdn.com/content/v1/55e2518ee4b077beb02498cf/1738192314808-SGN65UOM0C02FV5RN6LY/P1040348.JPG?format=2500w" alt="Matsumoto Store" class="w-100 h-100 object-fit-cover">
+        <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center">
+            <div class="text-center text-white">
+                <h2 class="display-4 fw-bold mb-4 text-shadow">Business Hours</h2>
+                <div class="mb-4">
+                    <p class="fs-5 mb-2">Sunday 10:00am-6:00pm</p>
+                    <p class="fs-5 mb-2">Monday 10:00am-6:00pm</p>
+                    <p class="fs-5 mb-2">Tuesday 10:00am-6:00pm</p>
+                    <p class="fs-5 mb-2">Wednesday 10:00am-6:00pm</p>
+                    <p class="fs-5 mb-2">Thursday 10:00am-6:00pm</p>
+                    <p class="fs-5 mb-2">Friday 10:00am-6:00pm</p>
+                    <p class="fs-5 mb-2">Saturday 10:00am-6:00pm</p>
+                </div>
+                <p class="fs-6 mb-3">Closed: Thanksgiving Day, Christmas 12/25, and New Year's Day 1/1</p>
+                <p class="fs-5 mb-4">Phone Number: (808)637-4827</p>
+                <a href="#" class="text-primary fs-5 fw-semibold">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-light py-5 border-top">
+        <div class="container">
+            <div class="text-center">
+                <p class="text-secondary mb-4">© M. Matsumoto Store Inc 2025</p>
+                
+                <div class="d-flex justify-content-center gap-4 mb-4">
+                    <a href="#" class="text-dark fs-4"><i class="bi bi-facebook"></i></a>
+                    <a href="#" class="text-dark fs-4"><i class="bi bi-instagram"></i></a>
+                    <a href="#" class="text-dark fs-4"><i class="bi bi-tiktok"></i></a>
+                </div>
+                
+                <div class="d-flex justify-content-center gap-4 flex-wrap">
+                    <a href="#" class="text-dark text-decoration-none fw-semibold small">FAQS</a>
+                    <a href="#" class="text-dark text-decoration-none fw-semibold small">RETURN POLICY</a>
+                    <a href="#" class="text-dark text-decoration-none fw-semibold small">SIZING CHART</a>
+                    <a href="#" class="text-dark text-decoration-none fw-semibold small">PRE-ORDER</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

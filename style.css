@@ -1,0 +1,56 @@
+/* Minimal Custom CSS - Most styling done with Bootstrap 5 utility classes */
+
+/* Navbar height to account for logo */
+.navbar {
+    min-height: 140px;
+}
+
+/* Logo specific styling */
+.logo-img {
+    height: 120px;
+    width: auto;
+}
+
+/* Prevent image overflow */
+section img {
+    display: block;
+}
+
+/* Text shadow for readability on images */
+.hero-title,
+.tagline-text,
+.text-shadow {
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+.business-hours-section p,
+.business-hours-section a {
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Navbar centering fix */
+.navbar-brand {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Hover effects */
+.nav-link:hover,
+.social-link:hover,
+a:hover {
+    opacity: 0.7;
+}
+
+/* Mobile responsive adjustments */
+@media (max-width: 991px) {
+    .navbar-brand {
+        position: relative;
+        left: 0;
+        transform: none;
+    }
+    
+    .logo-img {
+        height: 80px;
+    }
+}
